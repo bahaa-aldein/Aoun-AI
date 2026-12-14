@@ -27,7 +27,7 @@ Next.js API Routes · Prisma · MongoDB · Upstash Vector · Upstash Redis
 OpenAI GPT · OpenAI Embeddings API · OpenAI text-to-speech
 
 **Integrations**
-Stripe · NextAuth.js · Firebase · Google APIs · Meta APIs · SendPulse
+Stripe · NextAuth.js · Firebase · Google APIs · Meta APIs · Brevo
 
 ---
 
