@@ -15,6 +15,14 @@ A full-stack SaaS platform for building, training, and deploying AI-powered chat
 
 ---
 
+## Architecture
+
+A business trains the assistant on PDF or Word files, a website or FAQs. The content is processed in background jobs (QStash), embedded with OpenAI and stored in Upstash Vector. Visitors then ask through the website widget (chat or voice) or through WhatsApp, Messenger and Instagram, and the replies are based on the passages found there.
+
+![Aoun AI architecture: how a business trains the assistant and how it answers website and messaging visitors](docs/images/architecture.png)
+
+---
+
 ## Tech stack
 
 **Frontend**
@@ -28,28 +36,6 @@ OpenAI GPT · OpenAI Embeddings API · OpenAI text-to-speech
 
 **Integrations**
 Stripe · NextAuth.js · Firebase · Google APIs · Meta APIs · Brevo
-
----
-
-## Architecture overview
-
-```
-User uploads document
-       ↓
-Text extraction (PDF, Word, web crawl)
-       ↓
-Chunking + OpenAI embeddings
-       ↓
-Stored in Upstash Vector DB
-       ↓
-User sends chat message
-       ↓
-Query embedded → vector similarity search
-       ↓
-Top chunks + chat history sent to GPT
-       ↓
-Response cached in Redis → returned to user
-```
 
 ---
 
